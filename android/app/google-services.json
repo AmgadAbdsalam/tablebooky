@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "30992446100",
+    "project_id": "tablebooky-a56f4",
+    "storage_bucket": "tablebooky-a56f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30992446100:android:b17d0e15d6d3c337c03a81",
+        "android_client_info": {
+          "package_name": "com.example.booktable"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1UAiNHD85nHS8GavwhelMKnRWnN4lv94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
